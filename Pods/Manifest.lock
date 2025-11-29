@@ -1,0 +1,16 @@
+PODS:
+  - GoogleWebRTC (1.1.32000)
+
+DEPENDENCIES:
+  - GoogleWebRTC
+
+SPEC REPOS:
+  trunk:
+    - GoogleWebRTC
+
+SPEC CHECKSUMS:
+  GoogleWebRTC: 4d261187b30512efdb711d21fa961a6adf138717
+
+PODFILE CHECKSUM: a7dc31f0a13cbe14aa23d6c5947abac3ade5d3d4
+
+COCOAPODS: 1.16.2
